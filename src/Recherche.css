@@ -20,3 +20,21 @@
   .recherche-input::placeholder {
     color: #b2bec3;
   }
+  .recherche {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .recherche-btn {
+    padding: 10px 16px;
+    background-color: #0a6e31;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .recherche-btn:hover {
+    background-color: #085a27;
+  }
